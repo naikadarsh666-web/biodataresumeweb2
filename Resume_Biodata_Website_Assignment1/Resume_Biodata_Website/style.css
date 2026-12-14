@@ -1,0 +1,415 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #17233b;
+    --blue: #4263eb;
+    --light: #f4f7fc;
+    --text: #263248;
+    --muted: #718096;
+    --line: #e4eaf3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+}
+
+.site-header {
+    height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    box-shadow: 0 3px 18px #17233b0a;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -1px;
+}
+
+.brand span,
+h1 span {
+    color: var(--blue);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #647086;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--blue);
+}
+
+.hero {
+    min-height: calc(100vh - 130px);
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-copy {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+h1 {
+    color: var(--navy);
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.1;
+    margin: 16px 0;
+    letter-spacing: -2px;
+}
+
+h2 {
+    color: var(--navy);
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: 600;
+    margin-top: 0;
+}
+
+.intro,
+.page-heading > p:last-child {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    border: 0;
+    border-radius: 9px;
+    padding: 13px 21px;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.primary {
+    background: var(--blue);
+    color: #fff;
+}
+
+.primary:hover {
+    background: #304fc9;
+}
+
+.secondary {
+    background: #fff;
+    color: var(--blue);
+    border: 1px solid #dce4ff;
+}
+
+.profile-card {
+    background: #fff;
+    width: 290px;
+    padding: 38px 25px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px #17233b12;
+    flex-shrink: 0;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 22px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4263eb, #7c9cff);
+    color: #fff;
+    font-size: 38px;
+    font-weight: 800;
+    box-shadow: 0 10px 25px #4263eb33;
+}
+
+.profile-card h3 {
+    color: var(--navy);
+    margin-bottom: 7px;
+}
+
+.profile-card p,
+.profile-card span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.card-line {
+    height: 1px;
+    background: var(--line);
+    margin: 25px 0;
+}
+
+.page-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 25px 70px;
+}
+
+.narrow {
+    max-width: 850px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    font-size: 45px;
+}
+
+.resume-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.panel {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 30px #17233b08;
+}
+
+.panel h2 {
+    font-size: 19px;
+    margin: 0 0 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+}
+
+.panel p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.timeline-item {
+    border-left: 2px solid #dce4ff;
+    padding: 0 0 18px 17px;
+    margin-left: 5px;
+}
+
+.timeline-item h3,
+.project h3 {
+    font-size: 15px;
+    margin: 8px 0;
+    color: var(--navy);
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 9px;
+    background: #eef2ff;
+    color: #4263eb;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 6px;
+}
+
+.project {
+    padding: 0 0 18px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+}
+
+.skill-list li {
+    background: #f2f5fb;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+.sidebar ul:not(.skill-list) {
+    padding-left: 20px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.center-action {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.bio-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--line);
+}
+
+.bio-top h2 {
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.avatar.small {
+    width: 75px;
+    height: 75px;
+    font-size: 25px;
+    margin: 0;
+}
+
+.data-table {
+    margin-top: 15px;
+}
+
+.data-table div {
+    display: grid;
+    grid-template-columns: 38% 62%;
+    gap: 10px;
+    padding: 15px 10px;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+}
+
+.data-table div:nth-child(odd) {
+    background: #fafbfe;
+}
+
+.data-table span {
+    color: var(--muted);
+}
+
+.data-table strong {
+    color: var(--navy);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.note {
+    color: #7b8798;
+    font-size: 12px !important;
+    background: #f6f8fc;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #8b96a8;
+    font-size: 12px;
+    background: #fff;
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        padding: 0 5%;
+        height: auto;
+        min-height: 70px;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 7%;
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .profile-card {
+        width: min(100%, 320px);
+    }
+
+    .resume-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading h1 {
+        font-size: 38px;
+    }
+
+    .panel {
+        padding: 23px;
+    }
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+
+    .site-header,
+    footer,
+    .center-action {
+        display: none;
+    }
+
+    .page-wrap {
+        padding: 0;
+        max-width: none;
+    }
+
+    .panel {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+}
